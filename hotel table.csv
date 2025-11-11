@@ -1,0 +1,834 @@
+"hotel_id","hotel_name","address","city","country","phone_number","rating"
+1,"The Grand Vista","45 North St","New York","USA","212-555-0100",5
+2,"Ocean Breeze Resort","101 Beach Blvd","Miami","USA","305-555-0201",4
+3,"Mountain Peak Lodge","789 Alpine Way","Denver","USA","303-555-0302",5
+4,"Regal Palace Hotel","20 King St","London","UK","20-7555-0403",5
+5,"Sakura Gardens Inn","5-1-1 Ginza","Tokyo","Japan","3-5555-0504",4
+6,"Desert Oasis Suites","123 Sands Dr","Dubai","UAE","4-555-0605",5
+7,"The Heritage House","99 Old Town Rd","Rome","Italy","06-5555-0706",4
+8,"Emerald Coast Hotel","321 Seaview Ave","Barcelona","Spain","93-5555-0807",4
+9,"Urban Loft Stay","8 High Tech Ave","Seoul","South Korea","2-5555-0908",5
+10,"Maple Leaf Inn","67 Forest Lane","Toronto","Canada","416-555-1009",4
+11,"Sunset Boulevard Hotel","88 Hollywood Blvd","Los Angeles","USA","323-555-1110",4
+12,"The Riverfront Retreat","10 Water St","Chicago","USA","312-555-1211",4
+13,"Champs-Élysées Residence","50 Ave Marceau","Paris","France","1-5555-1312",5
+14,"Sydney Harbour View","1 Circular Quay","Sydney","Australia","02-5555-1413",5
+15,"Taj Gateway Suites","30 Marine Drive","Mumbai","India","22-5555-1514",4
+16,"Berlin Central Hotel","15 Hauptstraße","Berlin","Germany","30-5555-1615",4
+17,"Vienna Waltz Palace","2 Ringstrasse","Vienna","Austria","1-5555-1716",5
+18,"Cape Town Shores","4 Waterfront Rd","Cape Town","South Africa","21-5555-1817",5
+19,"Shanghai Tower Hotel","100 Century Ave","Shanghai","China","21-5555-1918",5
+20,"Rio Carnival Inn","15 Copacabana","Rio de Janeiro","Brazil","21-5555-2019",4
+21,"Alaskan Trails Lodge","20 Tundra Rd","Anchorage","USA","907-555-2120",4
+22,"Dublin Castle View","1 Parnell Sq","Dublin","Ireland","1-555-2221",4
+23,"Prague Bohemian Stay","8 Charles Bridge St","Prague","Czechia","2-555-2322",4
+24,"Athens Acropolis Suites","3 Plaka St","Athens","Greece","21-5555-2423",5
+25,"Amsterdam Canal House","12 Gracht Rd","Amsterdam","Netherlands","20-5555-2524",5
+26,"Cairo Pyramids Hotel","5 Desert Rd","Giza","Egypt","2-555-2625",4
+27,"Buenos Aires Tango Inn","7 Corrientes Ave","Buenos Aires","Argentina","11-5555-2726",4
+28,"Kuala Lumpur Skyscraper","1 Petronas St","Kuala Lumpur","Malaysia","3-555-2827",5
+29,"Helsinki Nordic Home","5 Snow Blvd","Helsinki","Finland","9-555-2928",4
+30,"Zurich Lakeside Manor","15 Bahnhofstrasse","Zurich","Switzerland","44-555-3029",5
+31,"Seattle Space Needle Inn","40 Pine St","Seattle","USA","206-555-3130",4
+32,"Boston Freedom Suites","15 Beacon Hill","Boston","USA","617-555-3231",4
+33,"Mexico City Zocalo","2 Main Plaza","Mexico City","Mexico","55-5555-3332",4
+34,"Oslo Fjord View","10 Harbour St","Oslo","Norway","2-555-3433",5
+35,"Lisbon Tram Stop Hostel","3 Bairro Alto","Lisbon","Portugal","21-555-3534",4
+36,"Budapest Danube Hotel","1 Chain Bridge Rd","Budapest","Hungary","1-555-3635",4
+37,"Bangkok Temple Stay","25 Sukhumvit Rd","Bangkok","Thailand","2-5555-3736",5
+38,"Istanbul Bosphorus","1 Sultanahmet Sq","Istanbul","Turkey","212-555-3837",5
+39,"Miami Beach Art Deco","10 Ocean Dr","Miami Beach","USA","305-555-3938",4
+40,"Stockholm Archipelago","5 Gamla Stan St","Stockholm","Sweden","8-555-4039",4
+41,"Houston NASA Hotel","15 Space Center Dr","Houston","USA","713-555-4140",4
+42,"San Francisco Bridge View","3 Golden Gate Ave","San Francisco","USA","415-555-4241",5
+43,"Kyoto Zen Garden Inn","1 Shijo Dori","Kyoto","Japan","75-555-4342",5
+44,"Edinburgh Royal Mile","20 High St","Edinburgh","UK","131-555-4443",4
+45,"Venice Grand Canal Suites","5 Rialto Bridge","Venice","Italy","041-555-4544",5
+46,"Johannesburg Gold Reef","1 Gold St","Johannesburg","South Africa","11-555-4645",4
+47,"Dubai Marina Tower","3 Sheik Zayed Rd","Dubai","UAE","4-555-4746",5
+48,"Montreal Old Port Stay","10 Rue Saint Paul","Montreal","Canada","514-555-4847",4
+49,"Phoenix Sun Valley Lodge","100 Desert Way","Phoenix","USA","602-555-4948",4
+50,"New Orleans Jazz Suites","5 Bourbon St","New Orleans","USA","504-555-5049",5
+51,"Seoul Gangnam Style Hotel","20 Teheran-ro","Seoul","South Korea","2-5555-5150",4
+52,"Geneva Jet d'Eau Inn","5 Lake Geneva Rd","Geneva","Switzerland","22-555-5251",5
+53,"Singapore Gardens Hotel","1 Bayfront Ave","Singapore","Singapore","65-5555-5352",5
+54,"Manila Bay View Hotel","15 Roxas Blvd","Manila","Philippines","2-555-5453",4
+55,"Hanoi Old Quarter","5 Hoan Kiem St","Hanoi","Vietnam","4-555-5554",4
+56,"Caracas Avila Hotel","10 Libertador Ave","Caracas","Venezuela","212-555-5655",4
+57,"Nairobi Safari Lodge","1 Wildlife Rd","Nairobi","Kenya","20-555-5756",4
+58,"Lima Miraflores Stay","5 Pacific Ave","Lima","Peru","1-555-5857",4
+59,"Auckland Sky Tower Hotel","1 Federal St","Auckland","New Zealand","9-555-5958",5
+60,"Taipei 101 View","20 Xinyi Rd","Taipei","Taiwan","2-555-6059",5
+61,"Dallas Cowboy Hotel","1 Star Blvd","Dallas","USA","214-555-6160",4
+62,"Washington DC Capital Suites","1600 Pennsylvania Ave","Washington DC","USA","202-555-6261",4
+63,"Copenhagen Little Mermaid","5 Nyhavn St","Copenhagen","Denmark","33-555-6362",4
+64,"Tel Aviv Beachfront","10 Hayarkon St","Tel Aviv","Israel","3-5555-6463",5
+65,"Casablanca Rick's Cafe","1 Rick Blvd","Casablanca","Morocco","522-55-6564",4
+66,"Kingston Reggae Inn","5 Bob Marley Rd","Kingston","Jamaica","876-555-6665",4
+67,"Mumbai Bollywood Stay","1 Juhu Beach Rd","Mumbai","India","22-5555-6766",5
+68,"New Delhi Lotus Suites","1 Connaught Place","New Delhi","India","11-5555-6867",4
+69,"Sao Paulo Business Tower","5 Paulista Ave","Sao Paulo","Brazil","11-5555-6968",5
+70,"Lisbon Fado House","1 Alfama St","Lisbon","Portugal","21-555-7069",4
+71,"Salt Lake City Temple View","1 Temple Square","Salt Lake City","USA","801-555-7170",4
+72,"San Diego Surf Hotel","10 Pacific Coast Hwy","San Diego","USA","619-555-7271",5
+73,"Havana Old Town Stay","5 Prado Blvd","Havana","Cuba","7-555-7372",4
+74,"Seoul Namsan Tower Inn","1 Namsan Rd","Seoul","South Korea","2-5555-7473",4
+75,"Beijing Great Wall Hotel","1 Wangfujing St","Beijing","China","10-5555-7574",4
+76,"Jakarta Tropical Suites","10 Sudirman St","Jakarta","Indonesia","21-5555-7675",5
+77,"Amman Citadel Hotel","5 Downtown Rd","Amman","Jordan","6-555-7776",4
+78,"Beirut Phoenicia Stay","1 Corniche St","Beirut","Lebanon","1-555-7877",4
+79,"Doha Pearl Hotel","1 West Bay","Doha","Qatar","4-555-7978",5
+80,"Abuja Capital Suites","10 Aso Rock Rd","Abuja","Nigeria","9-555-8079",4
+81,"Philadelphia Liberty Bell","1 Market St","Philadelphia","USA","215-555-8180",4
+82,"Baltimore Inner Harbor","5 Pratt St","Baltimore","USA","410-555-8281",5
+83,"Cairo Nile View","10 Corniche Rd","Cairo","Egypt","2-555-8382",4
+84,"Barcelona Gothic Quarter","5 Las Ramblas","Barcelona","Spain","93-5555-8483",5
+85,"Nice Promenade Hotel","10 Promenade des Anglais","Nice","France","4-555-8584",5
+86,"Marrakech Medina Riad","1 Souk St","Marrakech","Morocco","524-55-8685",4
+87,"Hong Kong Victoria Peak","1 Garden Rd","Hong Kong","China","852-5555-8786",5
+88,"Macau Casino Hotel","1 Cotai Strip","Macau","China","853-5555-8887",5
+89,"Osaka Dotonbori Inn","1 Shinsaibashi","Osaka","Japan","6-5555-8988",4
+90,"Athens Olympic Hotel","1 Kifisias Ave","Athens","Greece","21-5555-9089",4
+91,"Atlanta Peach Tree Hotel","10 Peachtree St","Atlanta","USA","404-555-9190",4
+92,"Detroit Motor City Stay","5 Woodward Ave","Detroit","USA","313-555-9291",4
+93,"San Juan Beachfront","1 Ashford Ave","San Juan","Puerto Rico","787-555-9392",5
+94,"Reykjavik Northern Lights","5 Laugavegur","Reykjavik","Iceland","5-555-9493",5
+95,"Dubrovnik Old Town","1 Stradun St","Dubrovnik","Croatia","20-555-9594",4
+96,"Krakow Wawel Suites","5 Market Square","Krakow","Poland","12-555-9695",4
+97,"Lagos Eko Hotel","1 Victoria Island","Lagos","Nigeria","1-555-9796",4
+98,"Accra Independence Stay","5 Liberation Rd","Accra","Ghana","21-555-9897",4
+99,"Santiago Andes View","10 Alameda Ave","Santiago","Chile","2-555-9998",4
+100,"Bogota Gold Museum Hotel","5 Carrera 7","Bogota","Colombia","1-555-0099",5
+101,"The Cityscape Inn","20 New Blvd","New York","USA","212-555-0101",4
+102,"Coastal Sands Resort","110 Seaside St","Miami","USA","305-555-0202",4
+103,"Forest Hideaway Lodge","800 Green Way","Denver","USA","303-555-0303",5
+104,"Empress Hotel","30 Queen St","London","UK","20-7555-0404",5
+105,"Kiyomizu Suites","6-2-2 Shibuya","Tokyo","Japan","3-5555-0505",4
+106,"Star Gazer Suites","130 Oasis Dr","Dubai","UAE","4-555-0606",5
+107,"Colosseum Grand Hotel","100 Ancient Rd","Rome","Italy","06-5555-0707",4
+108,"Mediterranean Dreams","330 Ocean Ave","Barcelona","Spain","93-5555-0808",4
+109,"Digital Hub Stay","9 Innovation Ave","Seoul","South Korea","2-5555-0909",5
+110,"Winter Garden Inn","70 Snowdrift Lane","Toronto","Canada","416-555-1010",3
+111,"Beverly Hills Luxury","90 Sunset Blvd","Los Angeles","USA","323-555-1111",5
+112,"Millennium Tower Hotel","11 River St","Chicago","USA","312-555-1212",4
+113,"Eiffel View Residence","60 Ave de la Bourdonnais","Paris","France","1-5555-1313",5
+114,"Bondi Beach Resort","2 Ramsgate Ave","Sydney","Australia","02-5555-1414",5
+115,"Marine Bay Suites","40 Worli Sea Face","Mumbai","India","22-5555-1515",4
+116,"Brandenburg Gate Hotel","20 Unter den Linden","Berlin","Germany","30-5555-1616",4
+117,"Schönbrunn Palace Hotel","3 Hietzinger Hauptstraße","Vienna","Austria","1-5555-1717",4
+118,"Table Mountain Inn","5 Rhodes Dr","Cape Town","South Africa","21-5555-1818",5
+119,"The Bund View Hotel","120 East Nanjing Rd","Shanghai","China","21-5555-1919",5
+120,"Ipanema Beach Hotel","20 Visconde de Pirajá","Rio de Janeiro","Brazil","21-5555-2020",4
+121,"Glacier Bay Lodge","30 Ice Rd","Anchorage","USA","907-555-2121",4
+122,"Temple Bar Inn","2 Parliament St","Dublin","Ireland","1-555-2222",4
+123,"Old Town Square Suites","10 Staroměstské náměstí","Prague","Czechia","2-555-2323",4
+124,"Plaka View Hotel","4 Adrianou St","Athens","Greece","21-5555-2424",5
+125,"Flower Market Hotel","15 Singel","Amsterdam","Netherlands","20-5555-2525",4
+126,"Sphinx View Hotel","6 Al Haram St","Giza","Egypt","2-555-2626",4
+127,"Recoleta Grand Hotel","8 Posadas St","Buenos Aires","Argentina","11-5555-2727",4
+128,"KLCC View Suites","2 Petronas St","Kuala Lumpur","Malaysia","3-555-2828",5
+129,"Baltic Sea Hotel","6 Shore Blvd","Helsinki","Finland","9-555-2929",4
+130,"Lake Zurich Hotel","20 Seestrasse","Zurich","Switzerland","44-555-3030",5
+131,"Pike Place Market Hotel","50 1st Ave","Seattle","USA","206-555-3131",4
+132,"Faneuil Hall Inn","20 North St","Boston","USA","617-555-3232",4
+133,"Reforma Avenue Hotel","3 Main Plaza","Mexico City","Mexico","55-5555-3333",4
+134,"Viking Ship Hotel","12 Coast St","Oslo","Norway","2-555-3434",5
+135,"Chiado Hostel","4 Rua Garrett","Lisbon","Portugal","21-555-3535",3
+136,"Fisherman's Bastion Hotel","20 Castle Hill","Budapest","Hungary","1-555-3636",4
+137,"Siam Square Hotel","30 Rama I Rd","Bangkok","Thailand","2-5555-3737",4
+138,"Hagia Sophia Suites","2 Sultanahmet Sq","Istanbul","Turkey","212-555-3838",5
+139,"South Beach Inn","20 Ocean Dr","Miami Beach","USA","305-555-3939",4
+140,"Vasa Museum Hotel","6 Djurgården Rd","Stockholm","Sweden","8-555-4040",4
+141,"Museum District Hotel","20 Montrose Blvd","Houston","USA","713-555-4141",4
+142,"Lombard Street Inn","5 Crooked Way","San Francisco","USA","415-555-4242",5
+143,"Arashiyama Bamboo Hotel","2 Shijo Dori","Kyoto","Japan","75-555-4343",5
+144,"Calton Hill Hotel","30 Regent Rd","Edinburgh","UK","131-555-4444",4
+145,"Piazza San Marco Suites","10 Saint Mark's Sq","Venice","Italy","041-555-4545",5
+146,"Soweto Towers Hotel","2 Tower St","Johannesburg","South Africa","11-555-4646",4
+147,"Palm Jumeirah Resort","5 Crescent Rd","Dubai","UAE","4-555-4747",5
+148,"Notre-Dame Basilica Hotel","20 Rue Notre Dame Ouest","Montreal","Canada","514-555-4848",4
+149,"Camelback Mountain Lodge","200 Mountain Way","Phoenix","USA","602-555-4949",4
+150,"Garden District Suites","10 Magazine St","New Orleans","USA","504-555-5050",4
+151,"Myeongdong Shopping Hotel","30 Myeongdong St","Seoul","South Korea","2-5555-5151",4
+152,"United Nations Hotel","10 Avenue de la Paix","Geneva","Switzerland","22-555-5252",5
+153,"Marina Bay Sands Hotel","2 Bayfront Ave","Singapore","Singapore","65-5555-5353",5
+154,"Makati Business Hotel","20 Ayala Ave","Manila","Philippines","2-555-5454",4
+155,"Hoan Kiem Lake View","10 Dinh Tien Hoang St","Hanoi","Vietnam","4-555-5555",4
+156,"El Silencio Hotel","15 Principal Ave","Caracas","Venezuela","212-555-5656",3
+157,"Masai Mara Lodge","2 Safari Rd","Nairobi","Kenya","20-555-5757",4
+158,"Barranco Art Hotel","10 Paseo de la República","Lima","Peru","1-555-5858",4
+159,"Waiheke Island View","2 Queens Wharf","Auckland","New Zealand","9-555-5959",5
+160,"Shilin Night Market Hotel","30 Zhongshan N Rd","Taipei","Taiwan","2-555-6060",4
+161,"Fort Worth Stockyards","10 Exchange Ave","Dallas","USA","214-555-6161",4
+162,"Georgetown Inn","30 M St NW","Washington DC","USA","202-555-6262",4
+163,"Tivoli Gardens Hotel","10 Vesterbrogade","Copenhagen","Denmark","33-555-6363",4
+164,"Jaffa Port Hotel","20 Yefet St","Tel Aviv","Israel","3-5555-6464",5
+165,"Rabat Kasbah Suites","5 Avenue Mohammed V","Rabat","Morocco","537-55-6565",4
+166,"Montego Bay Resort","10 Hip Strip","Montego Bay","Jamaica","876-555-6666",5
+167,"Gateway of India Hotel","2 Apollo Bunder","Mumbai","India","22-5555-6767",5
+168,"Red Fort Suites","2 Netaji Subhash Marg","New Delhi","India","11-5555-6868",4
+169,"Ibirapuera Park Hotel","10 República do Líbano","Sao Paulo","Brazil","11-5555-6969",5
+170,"Belen Tower Hotel","1 Restelo Ave","Lisbon","Portugal","21-555-7070",3
+171,"Mormon Temple Hotel","2 Temple Square","Salt Lake City","USA","801-555-7171",4
+172,"Coronado Island Resort","10 Orange Ave","San Diego","USA","619-555-7272",5
+173,"El Morro Suites","2 Castillo St","Havana","Cuba","7-555-7373",4
+174,"Lotte World Tower Hotel","10 Olympic-ro","Seoul","South Korea","2-5555-7474",4
+175,"Forbidden City Hotel","2 Jingshan Front St","Beijing","China","10-5555-7575",4
+176,"Taman Mini Hotel","2 Pintu 1","Jakarta","Indonesia","21-5555-7676",5
+177,"Petra View Hotel","1 Wadi Musa Rd","Amman","Jordan","6-555-7777",4
+178,"Raouché Rock Suites","10 Raouché St","Beirut","Lebanon","1-555-7878",4
+179,"Souq Waqif Hotel","2 Souq Waqif St","Doha","Qatar","4-555-7979",5
+180,"National Mosque Hotel","1 Shehu Shagari Way","Abuja","Nigeria","9-555-8080",4
+181,"Independence Hall Inn","2 Chestnut St","Philadelphia","USA","215-555-8181",4
+182,"Federal Hill Suites","10 Light St","Baltimore","USA","410-555-8282",5
+183,"Khan el-Khalili Hotel","2 El-Azhar St","Cairo","Egypt","2-555-8383",4
+184,"Park Güell Suites","10 Gràcia St","Barcelona","Spain","93-5555-8484",4
+185,"Cannes Film Festival Hotel","1 Croisette Blvd","Cannes","France","4-555-8585",5
+186,"Essaouira Beach Hotel","5 Avenue Oqba Ibn Nafaa","Essaouira","Morocco","524-55-8686",4
+187,"Tsim Sha Tsui Hotel","20 Nathan Rd","Hong Kong","China","852-5555-8787",5
+188,"Taipa Village Inn","5 Taipa St","Macau","China","853-5555-8888",5
+189,"Universal Studios Hotel","2 Sakurajima Minami","Osaka","Japan","6-5555-8989",4
+190,"The Parthenon Suites","5 Mitropoleos St","Athens","Greece","21-5555-9090",4
+191,"Centennial Olympic Park","5 Techwood Dr NW","Atlanta","USA","404-555-9191",4
+192,"Greektown Casino Hotel","10 Monroe St","Detroit","USA","313-555-9292",4
+193,"El Yunque View Hotel","20 Main St","San Juan","Puerto Rico","787-555-9393",5
+194,"Blue Lagoon Hotel","1 Blue Lagoon Rd","Reykjavik","Iceland","5-555-9494",5
+195,"Lokrum Island Suites","2 Obala Kneza Domagoja","Dubrovnik","Croatia","20-555-9595",4
+196,"Kazimierz Jewish Quarter","10 Szeroka St","Krakow","Poland","12-555-9696",4
+197,"Lekki Conservation Hotel","2 Lekki-Epe Expy","Lagos","Nigeria","1-555-9797",4
+198,"Osu Castle Hotel","1 Castle Rd","Accra","Ghana","21-555-9898",4
+199,"Cerro San Cristobal Hotel","20 Pio Nono","Santiago","Chile","2-555-9999",4
+200,"La Candelaria Suites","10 Calle 10","Bogota","Colombia","1-555-0000",5
+201,"The Grand Vista","45 North St","New York","USA","212-555-0100",5
+202,"Ocean Breeze Resort","101 Beach Blvd","Miami","USA","305-555-0201",4
+203,"Mountain Peak Lodge","789 Alpine Way","Denver","USA","303-555-0302",5
+204,"Regal Palace Hotel","20 King St","London","UK","20-7555-0403",5
+205,"Sakura Gardens Inn","5-1-1 Ginza","Tokyo","Japan","3-5555-0504",4
+206,"Desert Oasis Suites","123 Sands Dr","Dubai","UAE","4-555-0605",5
+207,"The Heritage House","99 Old Town Rd","Rome","Italy","06-5555-0706",4
+208,"Emerald Coast Hotel","321 Seaview Ave","Barcelona","Spain","93-5555-0807",4
+209,"Urban Loft Stay","8 High Tech Ave","Seoul","South Korea","2-5555-0908",5
+210,"Maple Leaf Inn","67 Forest Lane","Toronto","Canada","416-555-1009",4
+211,"Sunset Boulevard Hotel","88 Hollywood Blvd","Los Angeles","USA","323-555-1110",4
+212,"The Riverfront Retreat","10 Water St","Chicago","USA","312-555-1211",4
+213,"Champs-Élysées Residence","50 Ave Marceau","Paris","France","1-5555-1312",5
+214,"Sydney Harbour View","1 Circular Quay","Sydney","Australia","02-5555-1413",5
+215,"Taj Gateway Suites","30 Marine Drive","Mumbai","India","22-5555-1514",4
+216,"Berlin Central Hotel","15 Hauptstraße","Berlin","Germany","30-5555-1615",4
+217,"Vienna Waltz Palace","2 Ringstrasse","Vienna","Austria","1-5555-1716",5
+218,"Cape Town Shores","4 Waterfront Rd","Cape Town","South Africa","21-5555-1817",5
+219,"Shanghai Tower Hotel","100 Century Ave","Shanghai","China","21-5555-1918",5
+220,"Rio Carnival Inn","15 Copacabana","Rio de Janeiro","Brazil","21-5555-2019",4
+221,"Alaskan Trails Lodge","20 Tundra Rd","Anchorage","USA","907-555-2120",4
+222,"Dublin Castle View","1 Parnell Sq","Dublin","Ireland","1-555-2221",4
+223,"Prague Bohemian Stay","8 Charles Bridge St","Prague","Czechia","2-555-2322",4
+224,"Athens Acropolis Suites","3 Plaka St","Athens","Greece","21-5555-2423",5
+225,"Amsterdam Canal House","12 Gracht Rd","Amsterdam","Netherlands","20-5555-2524",5
+226,"Cairo Pyramids Hotel","5 Desert Rd","Giza","Egypt","2-555-2625",4
+227,"Buenos Aires Tango Inn","7 Corrientes Ave","Buenos Aires","Argentina","11-5555-2726",4
+228,"Kuala Lumpur Skyscraper","1 Petronas St","Kuala Lumpur","Malaysia","3-555-2827",5
+229,"Helsinki Nordic Home","5 Snow Blvd","Helsinki","Finland","9-555-2928",4
+230,"Zurich Lakeside Manor","15 Bahnhofstrasse","Zurich","Switzerland","44-555-3029",5
+231,"Seattle Space Needle Inn","40 Pine St","Seattle","USA","206-555-3130",4
+232,"Boston Freedom Suites","15 Beacon Hill","Boston","USA","617-555-3231",4
+233,"Mexico City Zocalo","2 Main Plaza","Mexico City","Mexico","55-5555-3332",4
+234,"Oslo Fjord View","10 Harbour St","Oslo","Norway","2-555-3433",5
+235,"Lisbon Tram Stop Hostel","3 Bairro Alto","Lisbon","Portugal","21-555-3534",4
+236,"Budapest Danube Hotel","1 Chain Bridge Rd","Budapest","Hungary","1-555-3635",4
+237,"Bangkok Temple Stay","25 Sukhumvit Rd","Bangkok","Thailand","2-5555-3736",5
+238,"Istanbul Bosphorus","1 Sultanahmet Sq","Istanbul","Turkey","212-555-3837",5
+239,"Miami Beach Art Deco","10 Ocean Dr","Miami Beach","USA","305-555-3938",4
+240,"Stockholm Archipelago","5 Gamla Stan St","Stockholm","Sweden","8-555-4039",4
+241,"Houston NASA Hotel","15 Space Center Dr","Houston","USA","713-555-4140",4
+242,"San Francisco Bridge View","3 Golden Gate Ave","San Francisco","USA","415-555-4241",5
+243,"Kyoto Zen Garden Inn","1 Shijo Dori","Kyoto","Japan","75-555-4342",5
+244,"Edinburgh Royal Mile","20 High St","Edinburgh","UK","131-555-4443",4
+245,"Venice Grand Canal Suites","5 Rialto Bridge","Venice","Italy","041-555-4544",5
+246,"Johannesburg Gold Reef","1 Gold St","Johannesburg","South Africa","11-555-4645",4
+247,"Dubai Marina Tower","3 Sheik Zayed Rd","Dubai","UAE","4-555-4746",5
+248,"Montreal Old Port Stay","10 Rue Saint Paul","Montreal","Canada","514-555-4847",4
+249,"Phoenix Sun Valley Lodge","100 Desert Way","Phoenix","USA","602-555-4948",4
+250,"New Orleans Jazz Suites","5 Bourbon St","New Orleans","USA","504-555-5049",5
+251,"Seoul Gangnam Style Hotel","20 Teheran-ro","Seoul","South Korea","2-5555-5150",4
+252,"Geneva Jet d'Eau Inn","5 Lake Geneva Rd","Geneva","Switzerland","22-555-5251",5
+253,"Singapore Gardens Hotel","1 Bayfront Ave","Singapore","Singapore","65-5555-5352",5
+254,"Manila Bay View Hotel","15 Roxas Blvd","Manila","Philippines","2-555-5453",4
+255,"Hanoi Old Quarter","5 Hoan Kiem St","Hanoi","Vietnam","4-555-5554",4
+256,"Caracas Avila Hotel","10 Libertador Ave","Caracas","Venezuela","212-555-5655",4
+257,"Nairobi Safari Lodge","1 Wildlife Rd","Nairobi","Kenya","20-555-5756",4
+258,"Lima Miraflores Stay","5 Pacific Ave","Lima","Peru","1-555-5857",4
+259,"Auckland Sky Tower Hotel","1 Federal St","Auckland","New Zealand","9-555-5958",5
+260,"Taipei 101 View","20 Xinyi Rd","Taipei","Taiwan","2-555-6059",5
+261,"Dallas Cowboy Hotel","1 Star Blvd","Dallas","USA","214-555-6160",4
+262,"Washington DC Capital Suites","1600 Pennsylvania Ave","Washington DC","USA","202-555-6261",4
+263,"Copenhagen Little Mermaid","5 Nyhavn St","Copenhagen","Denmark","33-555-6362",4
+264,"Tel Aviv Beachfront","10 Hayarkon St","Tel Aviv","Israel","3-5555-6463",5
+265,"Casablanca Rick's Cafe","1 Rick Blvd","Casablanca","Morocco","522-55-6564",4
+266,"Kingston Reggae Inn","5 Bob Marley Rd","Kingston","Jamaica","876-555-6665",4
+267,"Mumbai Bollywood Stay","1 Juhu Beach Rd","Mumbai","India","22-5555-6766",5
+268,"New Delhi Lotus Suites","1 Connaught Place","New Delhi","India","11-5555-6867",4
+269,"Sao Paulo Business Tower","5 Paulista Ave","Sao Paulo","Brazil","11-5555-6968",5
+270,"Lisbon Fado House","1 Alfama St","Lisbon","Portugal","21-555-7069",4
+271,"Salt Lake City Temple View","1 Temple Square","Salt Lake City","USA","801-555-7170",4
+272,"San Diego Surf Hotel","10 Pacific Coast Hwy","San Diego","USA","619-555-7271",5
+273,"Havana Old Town Stay","5 Prado Blvd","Havana","Cuba","7-555-7372",4
+274,"Seoul Namsan Tower Inn","1 Namsan Rd","Seoul","South Korea","2-5555-7473",4
+275,"Beijing Great Wall Hotel","1 Wangfujing St","Beijing","China","10-5555-7574",4
+276,"Jakarta Tropical Suites","10 Sudirman St","Jakarta","Indonesia","21-5555-7675",5
+277,"Amman Citadel Hotel","5 Downtown Rd","Amman","Jordan","6-555-7776",4
+278,"Beirut Phoenicia Stay","1 Corniche St","Beirut","Lebanon","1-555-7877",4
+279,"Doha Pearl Hotel","1 West Bay","Doha","Qatar","4-555-7978",5
+280,"Abuja Capital Suites","10 Aso Rock Rd","Abuja","Nigeria","9-555-8079",4
+281,"Philadelphia Liberty Bell","1 Market St","Philadelphia","USA","215-555-8180",4
+282,"Baltimore Inner Harbor","5 Pratt St","Baltimore","USA","410-555-8281",5
+283,"Cairo Nile View","10 Corniche Rd","Cairo","Egypt","2-555-8382",4
+284,"Barcelona Gothic Quarter","5 Las Ramblas","Barcelona","Spain","93-5555-8483",5
+285,"Nice Promenade Hotel","10 Promenade des Anglais","Nice","France","4-555-8584",5
+286,"Marrakech Medina Riad","1 Souk St","Marrakech","Morocco","524-55-8685",4
+287,"Hong Kong Victoria Peak","1 Garden Rd","Hong Kong","China","852-5555-8786",5
+288,"Macau Casino Hotel","1 Cotai Strip","Macau","China","853-5555-8887",5
+289,"Osaka Dotonbori Inn","1 Shinsaibashi","Osaka","Japan","6-5555-8988",4
+290,"Athens Olympic Hotel","1 Kifisias Ave","Athens","Greece","21-5555-9089",4
+291,"Atlanta Peach Tree Hotel","10 Peachtree St","Atlanta","USA","404-555-9190",4
+292,"Detroit Motor City Stay","5 Woodward Ave","Detroit","USA","313-555-9291",4
+293,"San Juan Beachfront","1 Ashford Ave","San Juan","Puerto Rico","787-555-9392",5
+294,"Reykjavik Northern Lights","5 Laugavegur","Reykjavik","Iceland","5-555-9493",5
+295,"Dubrovnik Old Town","1 Stradun St","Dubrovnik","Croatia","20-555-9594",4
+296,"Krakow Wawel Suites","5 Market Square","Krakow","Poland","12-555-9695",4
+297,"Lagos Eko Hotel","1 Victoria Island","Lagos","Nigeria","1-555-9796",4
+298,"Accra Independence Stay","5 Liberation Rd","Accra","Ghana","21-555-9897",4
+299,"Santiago Andes View","10 Alameda Ave","Santiago","Chile","2-555-9998",4
+300,"Bogota Gold Museum Hotel","5 Carrera 7","Bogota","Colombia","1-555-0099",5
+301,"The Cityscape Inn","20 New Blvd","New York","USA","212-555-0101",4
+302,"Coastal Sands Resort","110 Seaside St","Miami","USA","305-555-0202",4
+303,"Forest Hideaway Lodge","800 Green Way","Denver","USA","303-555-0303",5
+304,"Empress Hotel","30 Queen St","London","UK","20-7555-0404",5
+305,"Kiyomizu Suites","6-2-2 Shibuya","Tokyo","Japan","3-5555-0505",4
+306,"Star Gazer Suites","130 Oasis Dr","Dubai","UAE","4-555-0606",5
+307,"Colosseum Grand Hotel","100 Ancient Rd","Rome","Italy","06-5555-0707",4
+308,"Mediterranean Dreams","330 Ocean Ave","Barcelona","Spain","93-5555-0808",4
+309,"Digital Hub Stay","9 Innovation Ave","Seoul","South Korea","2-5555-0909",5
+310,"Winter Garden Inn","70 Snowdrift Lane","Toronto","Canada","416-555-1010",3
+311,"Beverly Hills Luxury","90 Sunset Blvd","Los Angeles","USA","323-555-1111",5
+312,"Millennium Tower Hotel","11 River St","Chicago","USA","312-555-1212",4
+313,"Eiffel View Residence","60 Ave de la Bourdonnais","Paris","France","1-5555-1313",5
+314,"Bondi Beach Resort","2 Ramsgate Ave","Sydney","Australia","02-5555-1414",5
+315,"Marine Bay Suites","40 Worli Sea Face","Mumbai","India","22-5555-1515",4
+316,"Brandenburg Gate Hotel","20 Unter den Linden","Berlin","Germany","30-5555-1616",4
+317,"Schönbrunn Palace Hotel","3 Hietzinger Hauptstraße","Vienna","Austria","1-5555-1717",4
+318,"Table Mountain Inn","5 Rhodes Dr","Cape Town","South Africa","21-5555-1818",5
+319,"The Bund View Hotel","120 East Nanjing Rd","Shanghai","China","21-5555-1919",5
+320,"Ipanema Beach Hotel","20 Visconde de Pirajá","Rio de Janeiro","Brazil","21-5555-2020",4
+321,"Glacier Bay Lodge","30 Ice Rd","Anchorage","USA","907-555-2121",4
+322,"Temple Bar Inn","2 Parliament St","Dublin","Ireland","1-555-2222",4
+323,"Old Town Square Suites","10 Staroměstské náměstí","Prague","Czechia","2-555-2323",4
+324,"Plaka View Hotel","4 Adrianou St","Athens","Greece","21-5555-2424",5
+325,"Flower Market Hotel","15 Singel","Amsterdam","Netherlands","20-5555-2525",4
+326,"Sphinx View Hotel","6 Al Haram St","Giza","Egypt","2-555-2626",4
+327,"Recoleta Grand Hotel","8 Posadas St","Buenos Aires","Argentina","11-5555-2727",4
+328,"KLCC View Suites","2 Petronas St","Kuala Lumpur","Malaysia","3-555-2828",5
+329,"Baltic Sea Hotel","6 Shore Blvd","Helsinki","Finland","9-555-2929",4
+330,"Lake Zurich Hotel","20 Seestrasse","Zurich","Switzerland","44-555-3030",5
+331,"Pike Place Market Hotel","50 1st Ave","Seattle","USA","206-555-3131",4
+332,"Faneuil Hall Inn","20 North St","Boston","USA","617-555-3232",4
+333,"Reforma Avenue Hotel","3 Main Plaza","Mexico City","Mexico","55-5555-3333",4
+334,"Viking Ship Hotel","12 Coast St","Oslo","Norway","2-555-3434",5
+335,"Chiado Hostel","4 Rua Garrett","Lisbon","Portugal","21-555-3535",3
+336,"Fisherman's Bastion Hotel","20 Castle Hill","Budapest","Hungary","1-555-3636",4
+337,"Siam Square Hotel","30 Rama I Rd","Bangkok","Thailand","2-5555-3737",4
+338,"Hagia Sophia Suites","2 Sultanahmet Sq","Istanbul","Turkey","212-555-3838",5
+339,"South Beach Inn","20 Ocean Dr","Miami Beach","USA","305-555-3939",4
+340,"Vasa Museum Hotel","6 Djurgården Rd","Stockholm","Sweden","8-555-4040",4
+341,"Museum District Hotel","20 Montrose Blvd","Houston","USA","713-555-4141",4
+342,"Lombard Street Inn","5 Crooked Way","San Francisco","USA","415-555-4242",5
+343,"Arashiyama Bamboo Hotel","2 Shijo Dori","Kyoto","Japan","75-555-4343",5
+344,"Calton Hill Hotel","30 Regent Rd","Edinburgh","UK","131-555-4444",4
+345,"Piazza San Marco Suites","10 Saint Mark's Sq","Venice","Italy","041-555-4545",5
+346,"Soweto Towers Hotel","2 Tower St","Johannesburg","South Africa","11-555-4646",4
+347,"Palm Jumeirah Resort","5 Crescent Rd","Dubai","UAE","4-555-4747",5
+348,"Notre-Dame Basilica Hotel","20 Rue Notre Dame Ouest","Montreal","Canada","514-555-4848",4
+349,"Camelback Mountain Lodge","200 Mountain Way","Phoenix","USA","602-555-4949",4
+350,"Garden District Suites","10 Magazine St","New Orleans","USA","504-555-5050",4
+351,"Myeongdong Shopping Hotel","30 Myeongdong St","Seoul","South Korea","2-5555-5151",4
+352,"United Nations Hotel","10 Avenue de la Paix","Geneva","Switzerland","22-555-5252",5
+353,"Marina Bay Sands Hotel","2 Bayfront Ave","Singapore","Singapore","65-5555-5353",5
+354,"Makati Business Hotel","20 Ayala Ave","Manila","Philippines","2-555-5454",4
+355,"Hoan Kiem Lake View","10 Dinh Tien Hoang St","Hanoi","Vietnam","4-555-5555",4
+356,"El Silencio Hotel","15 Principal Ave","Caracas","Venezuela","212-555-5656",3
+357,"Masai Mara Lodge","2 Safari Rd","Nairobi","Kenya","20-555-5757",4
+358,"Barranco Art Hotel","10 Paseo de la República","Lima","Peru","1-555-5858",4
+359,"Waiheke Island View","2 Queens Wharf","Auckland","New Zealand","9-555-5959",5
+360,"Shilin Night Market Hotel","30 Zhongshan N Rd","Taipei","Taiwan","2-555-6060",4
+361,"Fort Worth Stockyards","10 Exchange Ave","Dallas","USA","214-555-6161",4
+362,"Georgetown Inn","30 M St NW","Washington DC","USA","202-555-6262",4
+363,"Tivoli Gardens Hotel","10 Vesterbrogade","Copenhagen","Denmark","33-555-6363",4
+364,"Jaffa Port Hotel","20 Yefet St","Tel Aviv","Israel","3-5555-6464",5
+365,"Rabat Kasbah Suites","5 Avenue Mohammed V","Rabat","Morocco","537-55-6565",4
+366,"Montego Bay Resort","10 Hip Strip","Montego Bay","Jamaica","876-555-6666",5
+367,"Gateway of India Hotel","2 Apollo Bunder","Mumbai","India","22-5555-6767",5
+368,"Red Fort Suites","2 Netaji Subhash Marg","New Delhi","India","11-5555-6868",4
+369,"Ibirapuera Park Hotel","10 República do Líbano","Sao Paulo","Brazil","11-5555-6969",5
+370,"Belen Tower Hotel","1 Restelo Ave","Lisbon","Portugal","21-555-7070",3
+371,"Mormon Temple Hotel","2 Temple Square","Salt Lake City","USA","801-555-7171",4
+372,"Coronado Island Resort","10 Orange Ave","San Diego","USA","619-555-7272",5
+373,"El Morro Suites","2 Castillo St","Havana","Cuba","7-555-7373",4
+374,"Lotte World Tower Hotel","10 Olympic-ro","Seoul","South Korea","2-5555-7474",4
+375,"Forbidden City Hotel","2 Jingshan Front St","Beijing","China","10-5555-7575",4
+376,"Taman Mini Hotel","2 Pintu 1","Jakarta","Indonesia","21-5555-7676",5
+377,"Petra View Hotel","1 Wadi Musa Rd","Amman","Jordan","6-555-7777",4
+378,"Raouché Rock Suites","10 Raouché St","Beirut","Lebanon","1-555-7878",4
+379,"Souq Waqif Hotel","2 Souq Waqif St","Doha","Qatar","4-555-7979",5
+380,"National Mosque Hotel","1 Shehu Shagari Way","Abuja","Nigeria","9-555-8080",4
+381,"Independence Hall Inn","2 Chestnut St","Philadelphia","USA","215-555-8181",4
+382,"Federal Hill Suites","10 Light St","Baltimore","USA","410-555-8282",5
+383,"Khan el-Khalili Hotel","2 El-Azhar St","Cairo","Egypt","2-555-8383",4
+384,"Park Güell Suites","10 Gràcia St","Barcelona","Spain","93-5555-8484",4
+385,"Cannes Film Festival Hotel","1 Croisette Blvd","Cannes","France","4-555-8585",5
+386,"Essaouira Beach Hotel","5 Avenue Oqba Ibn Nafaa","Essaouira","Morocco","524-55-8686",4
+387,"Tsim Sha Tsui Hotel","20 Nathan Rd","Hong Kong","China","852-5555-8787",5
+388,"Taipa Village Inn","5 Taipa St","Macau","China","853-5555-8888",5
+389,"Universal Studios Hotel","2 Sakurajima Minami","Osaka","Japan","6-5555-8989",4
+390,"The Parthenon Suites","5 Mitropoleos St","Athens","Greece","21-5555-9090",4
+391,"Centennial Olympic Park","5 Techwood Dr NW","Atlanta","USA","404-555-9191",4
+392,"Greektown Casino Hotel","10 Monroe St","Detroit","USA","313-555-9292",4
+393,"El Yunque View Hotel","20 Main St","San Juan","Puerto Rico","787-555-9393",5
+394,"Blue Lagoon Hotel","1 Blue Lagoon Rd","Reykjavik","Iceland","5-555-9494",5
+395,"Lokrum Island Suites","2 Obala Kneza Domagoja","Dubrovnik","Croatia","20-555-9595",4
+396,"Kazimierz Jewish Quarter","10 Szeroka St","Krakow","Poland","12-555-9696",4
+397,"Lekki Conservation Hotel","2 Lekki-Epe Expy","Lagos","Nigeria","1-555-9797",4
+398,"Osu Castle Hotel","1 Castle Rd","Accra","Ghana","21-555-9898",4
+399,"Cerro San Cristobal Hotel","20 Pio Nono","Santiago","Chile","2-555-9999",4
+400,"La Candelaria Suites","10 Calle 10","Bogota","Colombia","1-555-0000",5
+401,"Aurora Borealis Inn","1 North Star Rd","Reykjavik","Iceland","5-555-4001",5
+402,"The Copper Kettle Hotel","15 River Bank","Dublin","Ireland","1-555-4002",4
+403,"Symphony Hall Suites","20 Music Row","Boston","USA","617-555-4003",5
+404,"Crimson Palace Hotel","5 Silk Road St","Beijing","China","10-5555-4004",4
+405,"Azure Sea Resort","30 Coast Blvd","Nice","France","4-555-4005",5
+406,"The Golden Compass","10 Explorer Ln","Amsterdam","Netherlands","20-5555-4006",4
+407,"Terra Cotta Inn","5 Soldier Way","Xi'an","China","29-5555-4007",4
+408,"Machu Picchu View","1 Inca Trail Rd","Cusco","Peru","84-555-4008",5
+409,"Patagonia Glacier Lodge","5 Iceberg Ave","El Calafate","Argentina","2902-55-4009",5
+410,"Aegean Sun Hotel","15 Mykonos Beach","Mykonos","Greece","22890-55-4010",4
+411,"The Renaissance Tower","25 Art Gallery Pl","Florence","Italy","055-555-4011",5
+412,"Mount Fuji Zen Stay","10 Sacred Peak Rd","Kawaguchiko","Japan","555-555-4012",5
+413,"Bohemian Rhapsody Suites","10 Opera Ave","Prague","Czechia","2-555-4013",4
+414,"Desert Rose Manor","5 Sand Dune St","Marrakech","Morocco","524-55-4014",4
+415,"Andes Peaks Inn","30 Mountain Rd","Quito","Ecuador","2-555-4015",4
+416,"The Emerald Isle Inn","1 Shamrock Ln","Galway","Ireland","91-555-4016",4
+417,"Hollywood Dream Hotel","10 Studio Blvd","Los Angeles","USA","323-555-4017",5
+418,"Manhattan Loft Hotel","5 Broadway St","New York","USA","212-555-4018",5
+419,"The Silicon Valley Hub","10 Tech Dr","San Jose","USA","408-555-4019",4
+420,"Golden Gate Suites","20 Marina Blvd","San Francisco","USA","415-555-4020",4
+421,"Texas Star Lodge","50 Ranch Way","Austin","USA","512-555-4021",4
+422,"Liberty View Hotel","10 Independence Mall","Philadelphia","USA","215-555-4022",4
+423,"Niagara Falls Inn","1 Falls View Dr","Niagara Falls","Canada","905-555-4023",5
+424,"Rocky Mountain Retreat","5 Pine Cone Rd","Calgary","Canada","403-555-4024",5
+425,"Tulum Mayan Suites","10 Cenote Way","Tulum","Mexico","984-555-4025",4
+426,"Cancun Beach Palace","20 Zona Hotelera","Cancun","Mexico","998-555-4026",5
+427,"The Arabian Nights Hotel","1 Souk Rd","Muscat","Oman","24-555-4027",4
+428,"Red Sea Dive Resort","1 Coral Reef St","Sharm el-Sheikh","Egypt","69-555-4028",5
+429,"Kilimanjaro View Hotel","5 Safari Trail","Arusha","Tanzania","27-555-4029",5
+430,"Victoria Falls Lodge","1 Zambezi Rd","Livingstone","Zambia","213-55-4030",4
+431,"The Great Barrier Reef Inn","10 Dive St","Cairns","Australia","07-5555-4031",5
+432,"Hobbiton Stay","5 Green Dragon Rd","Auckland","New Zealand","9-555-4032",4
+433,"Hawaiian Paradise Resort","10 Waikiki Beach","Honolulu","USA","808-555-4033",5
+434,"Alaskan Gold Rush Inn","1 Claim St","Fairbanks","USA","907-555-4034",4
+435,"Cuban Cigar Suites","20 Malecon Ave","Havana","Cuba","7-555-4035",4
+436,"Jamaican Rasta Resort","1 Seven Mile Beach","Negril","Jamaica","876-555-4036",4
+437,"St. Barts Luxury Villas","5 Billionaire Row","Gustavia","France","590-555-4037",5
+438,"Swiss Alps Chalet","10 Matterhorn Rd","Zermatt","Switzerland","27-555-4038",5
+439,"Black Forest Inn","1 Schwarzwald St","Freiburg","Germany","761-555-4039",4
+440,"Oktoberfest Hotel","5 Beer Garden Pl","Munich","Germany","89-555-4040",4
+441,"Transylvania Castle Suites","1 Dracula Rd","Bran","Romania","268-555-4041",5
+442,"The Red Square Hotel","1 Kremlin Ave","Moscow","Russia","495-555-4042",5
+443,"St. Petersburg Hermitage","5 Winter Palace Sq","Saint Petersburg","Russia","812-555-4043",5
+444,"Gobi Desert Lodge","1 Sand Sea Rd","Ulaanbaatar","Mongolia","11-555-4044",4
+445,"Himalayan Trekker Stop","1 Everest Basecamp Rd","Kathmandu","Nepal","1-555-4045",4
+446,"Angkor Wat Hotel","5 Temple Rd","Siem Reap","Cambodia","63-555-4046",4
+447,"Ha Long Bay Suites","10 Limestone St","Hanoi","Vietnam","4-555-4047",5
+448,"Borobudur Temple Inn","1 Volcano Rd","Yogyakarta","Indonesia","274-555-4048",4
+449,"Bali Rice Terrace Resort","5 Ubud Green Way","Ubud","Indonesia","361-555-4049",5
+450,"Maldives Water Villa","1 Ocean View Dr","Male","Maldives","960-555-4050",5
+451,"Colombo Tea Plantation Stay","1 Spice Garden Rd","Colombo","Sri Lanka","11-555-4051",4
+452,"Kyoto Geisha House","5 Gion Corner","Kyoto","Japan","75-555-4052",5
+453,"Hong Kong Dim Sum Suites","1 Canton Rd","Hong Kong","China","852-5555-4053",5
+454,"Macau Portuguese Hotel","1 Senado Square","Macau","China","853-5555-4054",4
+455,"Taipei Night Market Inn","10 Keelung Rd","Taipei","Taiwan","2-555-4055",4
+456,"Jeju Island Volcanic Inn","5 Hallasan Way","Jeju City","South Korea","64-555-4056",4
+457,"Shanghai Oriental Pearl","15 Lujiazui Rd","Shanghai","China","21-5555-4057",5
+458,"Dubai Burj Khalifa View","1 Sheikh Zayed Rd","Dubai","UAE","4-555-4058",5
+459,"Abu Dhabi Desert Palace","1 Corniche Rd","Abu Dhabi","UAE","2-555-4059",5
+460,"Doha Falcon Suites","10 Al Corniche St","Doha","Qatar","4-555-4060",4
+461,"Riyadh Business Gate","5 King Fahd Rd","Riyadh","Saudi Arabia","11-5555-4061",4
+462,"Amman Roman Theatre Hotel","1 Hashemite Plaza","Amman","Jordan","6-555-4062",4
+463,"Beirut Downtown Stay","5 Martyrs' Square","Beirut","Lebanon","1-555-4063",5
+464,"Istanbul Spice Market Inn","1 Eminönü St","Istanbul","Turkey","212-555-4064",5
+465,"Cairo Museum Suites","1 Tahrir Square","Cairo","Egypt","2-555-4065",4
+466,"Tunis Medina Hotel","5 Souk El Bey","Tunis","Tunisia","71-555-4066",4
+467,"Cape Town V&A Waterfront","1 Table Bay Blvd","Cape Town","South Africa","21-5555-4067",5
+468,"Nairobi Giraffe Manor","1 Karen Rd","Nairobi","Kenya","20-555-4068",5
+469,"Lagos Palm Suites","10 Eko Atlantic","Lagos","Nigeria","1-555-4069",4
+470,"Accra Beach Hotel","5 Independence Ave","Accra","Ghana","21-555-4070",4
+471,"Rio de Janeiro Sugarloaf","1 Guanabara Bay","Rio de Janeiro","Brazil","21-5555-4071",4
+472,"Buenos Aires Boca Suites","10 Caminito St","Buenos Aires","Argentina","11-5555-4072",5
+473,"Santiago Wine Country Inn","1 Vina del Mar Rd","Santiago","Chile","2-555-4073",4
+474,"Bogota Coffee Lodge","5 Zona Rosa St","Bogota","Colombia","1-555-4074",4
+475,"Panama Canal View","1 Miraflores Locks Rd","Panama City","Panama","507-555-4075",5
+476,"San Juan Old Town Inn","5 Fortaleza St","San Juan","Puerto Rico","787-555-4076",4
+477,"Miami Design District","10 NE 40th St","Miami","USA","305-555-4077",5
+478,"Chicago Loop Hotel","25 Wacker Dr","Chicago","USA","312-555-4078",5
+479,"Dallas Arts District","5 Flora St","Dallas","USA","214-555-4079",4
+480,"Denver Mile High Hotel","10 16th Street Mall","Denver","USA","303-555-4080",4
+481,"Las Vegas Strip Suites","30 Las Vegas Blvd","Las Vegas","USA","702-555-4081",5
+482,"Grand Canyon Lodge","1 South Rim Rd","Grand Canyon","USA","928-555-4082",4
+483,"Portland Rose Garden Inn","5 SW Broadway","Portland","USA","503-555-4083",4
+484,"Vancouver Granville Island","1 Lonsdale Quay","Vancouver","Canada","604-555-4084",5
+485,"Toronto CN Tower Suites","25 Bremner Blvd","Toronto","Canada","416-555-4085",5
+486,"Quebec Old City Inn","10 Rue Saint-Jean","Quebec City","Canada","418-555-4086",5
+487,"Boston Common Hotel","1 Park St","Boston","USA","617-555-4087",4
+488,"Washington DC Smithsonian","10 Constitution Ave","Washington DC","USA","202-555-4088",5
+489,"New Orleans French Quarter","5 Royal St","New Orleans","USA","504-555-4089",4
+490,"Memphis Beale Street Hotel","1 Elvis Presley Blvd","Memphis","USA","901-555-4090",4
+491,"San Antonio Riverwalk","10 Commerce St","San Antonio","USA","210-555-4091",4
+492,"Atlanta CNN Center Hotel","5 Marietta St NW","Atlanta","USA","404-555-4092",4
+493,"Orlando Theme Park Suites","1 Disney World Dr","Orlando","USA","407-555-4093",5
+494,"Savannah Historic Inn","1 Bay St","Savannah","USA","912-555-4094",5
+495,"Charleston Battery Hotel","5 East Bay St","Charleston","USA","843-555-4095",5
+496,"Detroit Renaissance Center","100 Renaissance Center","Detroit","USA","313-555-4096",4
+497,"Cleveland Rock & Roll Inn","5 E 9th St","Cleveland","USA","216-555-4097",4
+498,"Pittsburgh Three Rivers","1 North Shore Dr","Pittsburgh","USA","412-555-4098",4
+499,"Milwaukee Brewery Hotel","5 Water St","Milwaukee","USA","414-555-4099",4
+500,"St. Louis Arch View","1 Memorial Dr","St. Louis","USA","314-555-4100",4
+501,"Kansas City Jazz Suites","18th & Vine","Kansas City","USA","816-555-4101",4
+502,"Omaha Old Market Hotel","10 Harney St","Omaha","USA","402-555-4102",4
+503,"Salt Lake City Ski Lodge","1 Snowbird Dr","Salt Lake City","USA","801-555-4103",5
+504,"Boise Potato Inn","5 Capitol Blvd","Boise","USA","208-555-4104",4
+505,"Seattle Waterfront Inn","1 Pier 57","Seattle","USA","206-555-4105",4
+506,"Anchorage Coastal Hotel","10 Ocean Dock Rd","Anchorage","USA","907-555-4106",4
+507,"Mexico City Polanco Suites","10 Masaryk Ave","Mexico City","Mexico","55-5555-4107",5
+508,"Guadalajara Tequila Inn","5 Juárez Ave","Guadalajara","Mexico","33-555-4108",4
+509,"Havana Malecón Inn","1 Malecón Blvd","Havana","Cuba","7-555-4109",4
+510,"Kingston Blue Mountain","5 Coffee Bean Rd","Kingston","Jamaica","876-555-4110",5
+511,"Port-au-Prince Citadel","1 Champ de Mars","Port-au-Prince","Haiti","509-555-4111",3
+512,"Santo Domingo Colonial","1 El Conde St","Santo Domingo","Dom. Rep.","809-555-4112",4
+513,"San Jose Volcano View","1 Poás Volcano Rd","San Jose","Costa Rica","506-555-4113",5
+514,"Managua Lake Hotel","5 Ruben Dario St","Managua","Nicaragua","505-555-4114",4
+515,"Tegucigalpa Mountain Stay","1 La Tigra Rd","Tegucigalpa","Honduras","504-555-4115",4
+516,"San Salvador History Inn","10 Roosevelt Ave","San Salvador","El Salvador","503-555-4116",4
+517,"Guatemala City Maya Suites","5 La Reforma Ave","Guatemala City","Guatemala","502-555-4117",4
+518,"Belize Barrier Reef Resort","1 Ambergris Caye","Belize City","Belize","501-555-4118",5
+519,"Caracas Angel Falls Inn","10 Gran Sabana Rd","Caracas","Venezuela","212-555-4119",4
+520,"Bogota Gold Street Hotel","10 Jiménez de Quesada","Bogota","Colombia","1-555-4120",4
+521,"Medellin Flower Festival","5 Poblado Ave","Medellin","Colombia","4-555-4121",5
+522,"Lima Colonial Suites","1 Plaza Mayor","Lima","Peru","1-555-4122",4
+523,"Cusco Sacred Valley Inn","1 Sol Ave","Cusco","Peru","84-555-4123",5
+524,"Rio Copacabana Palace","10 Av Atlântica","Rio de Janeiro","Brazil","21-5555-4124",5
+525,"Sao Paulo Art Museum Stay","20 Av Paulista","Sao Paulo","Brazil","11-5555-4125",5
+526,"Buenos Aires Tango Suites","1 Carlos Gardel St","Buenos Aires","Argentina","11-5555-4126",4
+527,"Santiago Central Market","10 San Pablo St","Santiago","Chile","2-555-4127",4
+528,"Valparaíso Hill Hotel","5 Cerro Alegre","Valparaíso","Chile","32-555-4128",4
+529,"Montevideo Old City Inn","1 Plaza Independencia","Montevideo","Uruguay","2-555-4129",4
+530,"Asunción Government Palace","5 Paraguayo Independiente","Asunción","Paraguay","21-555-4130",4
+531,"London Tower Bridge Hotel","5 St Katharine's Way","London","UK","20-7555-4131",5
+532,"Paris Montmartre Suites","10 Rue des Abbesses","Paris","France","1-5555-4132",5
+533,"Rome Trevi Fountain Inn","1 Via della Muratte","Rome","Italy","06-5555-4133",5
+534,"Madrid Plaza Mayor Hotel","5 Calle Mayor","Madrid","Spain","91-555-4134",4
+535,"Barcelona Gaudí View","1 Passeig de Gràcia","Barcelona","Spain","93-5555-4135",5
+536,"Lisbon Belem Hotel","5 Praça do Império","Lisbon","Portugal","21-555-4136",4
+537,"Berlin Museum Island","1 Bodestraße","Berlin","Germany","30-5555-4137",5
+538,"Vienna State Opera Hotel","1 Opernring","Vienna","Austria","1-5555-4138",4
+539,"Prague Charles Bridge Hotel","1 Karlův most","Prague","Czechia","2-555-4139",4
+540,"Budapest Parliament Suites","1 Kossuth Lajos Square","Budapest","Hungary","1-555-4140",4
+541,"Athens Plaka Hotel","1 Adrianou St","Athens","Greece","21-5555-4141",5
+542,"Istanbul Blue Mosque View","1 At Meydanı Cd","Istanbul","Turkey","212-555-4142",5
+543,"Stockholm Old Town Hotel","1 Stortorget","Stockholm","Sweden","8-555-4143",4
+544,"Oslo Opera House Hotel","1 Kirsten Flagstads Pl","Oslo","Norway","2-555-4144",5
+545,"Copenhagen Nyhavn Inn","1 Nyhavn Quay","Copenhagen","Denmark","33-555-4145",4
+546,"Helsinki Market Square","1 Eteläranta","Helsinki","Finland","9-555-4146",4
+547,"Warsaw Old Town Hotel","1 Castle Square","Warsaw","Poland","22-5555-4147",4
+548,"Krakow Wawel Castle Inn","1 Smocza St","Krakow","Poland","12-555-4148",5
+549,"Kyiv Independence Hotel","1 Maidan Nezalezhnosti","Kyiv","Ukraine","44-555-4149",4
+550,"Bucharest Parliament Hotel","1 Bulevardul Unirii","Bucharest","Romania","21-555-4150",4
+551,"Sofia Vitosha Hotel","1 Vitosha Blvd","Sofia","Bulgaria","2-555-4151",4
+552,"Zagreb Ban Jelačić Hotel","1 Jelačić Square","Zagreb","Croatia","1-555-4152",4
+553,"Dubrovnik Walls View","1 Peline St","Dubrovnik","Croatia","20-555-4153",5
+554,"Belgrade Kalemegdan Inn","1 Pariska St","Belgrade","Serbia","11-555-4154",4
+555,"Ljubljana Triple Bridge","1 Prešeren Square","Ljubljana","Slovenia","1-555-4155",4
+556,"Sarajevo Latin Bridge","1 Obala Kulina Bana","Sarajevo","Bosnia","33-555-4156",4
+557,"Skopje Vardar Hotel","1 Macedonia Square","Skopje","Macedonia","2-555-4157",4
+558,"Tirana Skanderbeg Suites","1 Skanderbeg Square","Tirana","Albania","4-555-4158",4
+559,"The Vatican City Inn","1 Via della Conciliazione","Rome","Italy","06-5555-4159",5
+560,"San Marino Fortress Hotel","1 Passo delle Streghe","San Marino","San Marino","0549-55-4160",5
+561,"Monaco Casino Hotel","1 Place du Casino","Monte Carlo","Monaco","377-555-4161",5
+562,"Andorra La Vella Spa","1 Meritxell Ave","Andorra la Vella","Andorra","376-555-4162",5
+563,"Luxembourg City Suites","1 Grande-Rue","Luxembourg City","Luxembourg","4-555-4163",4
+564,"Brussels Grand Place Hotel","1 Grote Markt","Brussels","Belgium","2-555-4164",5
+565,"The Hague Peace Palace","1 Carnegieplein","The Hague","Netherlands","70-555-4165",5
+566,"Hamburg Harbour Hotel","5 Landungsbrücken","Hamburg","Germany","40-555-4166",4
+567,"Zurich Bahnhofstrasse Suites","1 Paradeplatz","Zurich","Switzerland","44-555-4167",5
+568,"Geneva Lake Geneva Hotel","1 Quai du Mont-Blanc","Geneva","Switzerland","22-555-4168",5
+569,"Milan Duomo Suites","1 Piazza del Duomo","Milan","Italy","02-5555-4169",5
+570,"Venice Murano Glass Hotel","1 Fondamenta dei Vetrai","Venice","Italy","041-555-4170",4
+571,"Naples Pompeii View","1 Via Caracciolo","Naples","Italy","081-555-4171",4
+572,"Palermo Sicilian Inn","1 Via Maqueda","Palermo","Italy","091-555-4172",4
+573,"Valletta Grand Harbour","1 St. Lucia Street","Valletta","Malta","356-555-4173",5
+574,"Cyprus Aphrodite Hotel","1 Paphos Beach Rd","Paphos","Cyprus","26-555-4174",5
+575,"Beirut Roman Baths Inn","1 Riad Solh Square","Beirut","Lebanon","1-555-4175",4
+576,"Damascus Old City Hotel","1 Straight St","Damascus","Syria","11-555-4176",4
+577,"Baghdad Tigris View","1 Al Rashid St","Baghdad","Iraq","1-555-4177",3
+578,"Tehran Azadi Suites","1 Azadi Square","Tehran","Iran","21-5555-4178",4
+579,"Kabul Bazaari Inn","1 Chicken St","Kabul","Afghanistan","20-555-4179",4
+580,"Islamabad Parliament Hotel","1 Constitution Ave","Islamabad","Pakistan","51-555-4180",4
+581,"Karachi Arabian Sea Suites","1 Beach Rd","Karachi","Pakistan","21-5555-4181",4
+582,"New Delhi Red Fort View","5 Chandni Chowk","New Delhi","India","11-5555-4182",4
+583,"Mumbai Colaba Inn","1 Taj Mahal Palace Rd","Mumbai","India","22-5555-4183",5
+584,"Bangalore Tech Suites","1 MG Road","Bangalore","India","80-555-4184",4
+585,"Chennai Marina Beach Hotel","1 Kamarajar Salai","Chennai","India","44-555-4185",4
+586,"Kolkata Howrah Bridge Inn","1 Strand Rd","Kolkata","India","33-555-4186",4
+587,"Dhaka Old Town Hotel","1 Lalbagh Rd","Dhaka","Bangladesh","2-555-4187",4
+588,"Kathmandu Thamel Hotel","1 Tourist Hub Rd","Kathmandu","Nepal","1-555-4188",4
+589,"Thimphu Buddha View","1 Chorten Lam","Thimphu","Bhutan","2-555-4189",5
+590,"Phnom Penh Royal Palace","1 Sisowath Quay","Phnom Penh","Cambodia","23-555-4190",4
+591,"Hanoi Hoan Kiem Hotel","5 Le Thai To St","Hanoi","Vietnam","4-555-4191",5
+592,"Ho Chi Minh Ben Thanh Inn","1 Le Loi St","Ho Chi Minh City","Vietnam","8-5555-4192",4
+593,"Bangkok Chao Phraya View","1 Charoen Krung Rd","Bangkok","Thailand","2-5555-4193",5
+594,"Kuala Lumpur Batu Caves","1 Jalan Tunku Abdul Rahman","Kuala Lumpur","Malaysia","3-555-4194",4
+595,"Singapore Chinatown Inn","1 Pagoda St","Singapore","Singapore","65-5555-4195",5
+596,"Jakarta Old Batavia Hotel","1 Kali Besar Timur","Jakarta","Indonesia","21-5555-4196",4
+597,"Manila Intramuros Suites","1 General Luna St","Manila","Philippines","2-555-4197",4
+598,"Cebu Mactan Island Resort","1 Mactan Shrine Rd","Cebu City","Philippines","32-555-4198",5
+599,"Taipei Shilin Night Market","1 Dadong Rd","Taipei","Taiwan","2-555-4199",4
+600,"Seoul Bukchon Hanok Stay","1 Gyedong-gil","Seoul","South Korea","2-5555-4200",5
+601,"Tokyo Imperial Palace Hotel","1 Chiyoda Ward","Tokyo","Japan","3-5555-4201",5
+602,"Osaka Castle View Inn","1 Osakajo","Osaka","Japan","6-5555-4202",4
+603,"Sapporo Snow Festival Hotel","1 Odori Park","Sapporo","Japan","11-555-4203",4
+604,"Perth Swan River Hotel","1 Barrack St","Perth","Australia","08-5555-4204",5
+605,"Adelaide Wine Region Suites","1 King William St","Adelaide","Australia","08-5555-4205",4
+606,"Melbourne Tram Hotel","1 Swanston St","Melbourne","Australia","03-5555-4206",5
+607,"Sydney Opera House Suites","1 Macquarie St","Sydney","Australia","02-5555-4207",5
+608,"Wellington Parliament Hotel","1 Lambton Quay","Wellington","New Zealand","4-555-4208",4
+609,"Christchurch Garden Inn","1 Cambridge Terrace","Christchurch","New Zealand","3-555-4209",4
+610,"Fiji Beach Resort","1 Coral Coast Rd","Nadi","Fiji","679-555-4210",5
+611,"Tahiti Overwater Bungalow","1 Lagoon Dr","Papeete","Fr. Poly.","689-555-4211",5
+612,"Hawaii Volcano Hotel","1 Crater Rim Dr","Hilo","USA","808-555-4212",4
+613,"Juneau Glacier Inn","1 Glacier Highway","Juneau","USA","907-555-4213",4
+614,"Vancouver Island Resort","1 Inner Harbour","Victoria","Canada","250-555-4214",5
+615,"Banff Springs Hotel","1 Tunnel Mountain Dr","Banff","Canada","403-555-4215",5
+616,"Ottawa Parliament Hill","1 Wellington St","Ottawa","Canada","613-555-4216",5
+617,"Detroit Jazz Club Hotel","1 Woodward Ave","Detroit","USA","313-555-4217",4
+618,"Cleveland Terminal Tower","1 Public Square","Cleveland","USA","216-555-4218",4
+619,"Cincinnati Riverfront Inn","1 Pete Rose Way","Cincinnati","USA","513-555-4219",4
+620,"Louisville Derby Hotel","1 Central Ave","Louisville","USA","502-555-4220",4
+621,"Indianapolis Motor Speedway","16th St & Georgetown Rd","Indianapolis","USA","317-555-4221",4
+622,"Nashville Country Inn","1 Music Circle","Nashville","USA","615-555-4222",5
+623,"Atlanta Coca-Cola Hotel","1 World of Coca-Cola Dr","Atlanta","USA","404-555-4223",4
+624,"Miami Vizcaya Suites","1 Vizcaya Museum Dr","Miami","USA","305-555-4224",5
+625,"Tampa Bay Pirate Inn","1 Channelside Dr","Tampa","USA","813-555-4225",4
+626,"New Orleans Voodoo Suites","1 Basin St","New Orleans","USA","504-555-4226",5
+627,"Houston Galleria Hotel","1 Westheimer Rd","Houston","USA","713-555-4227",4
+628,"San Antonio Alamo Hotel","1 The Alamo Plaza","San Antonio","USA","210-555-4228",5
+629,"Phoenix Taliesin West","1 Frank Lloyd Wright Blvd","Phoenix","USA","602-555-4229",4
+630,"Tucson Desert Museum","1 Ajo Way","Tucson","USA","520-555-4230",4
+631,"Las Vegas Hoover Dam Inn","1 Boulder City Pkwy","Las Vegas","USA","702-555-4231",5
+632,"Reno Tahoe Resort","1 S Virginia St","Reno","USA","775-555-4232",5
+633,"Sacramento Capitol Hotel","10th & L St","Sacramento","USA","916-555-4233",4
+634,"Portland Voodoo Doughnut","1 SW 3rd Ave","Portland","USA","503-555-4234",4
+635,"Seattle Boeing Field Inn","1 E Marginal Way S","Seattle","USA","206-555-4235",4
+636,"Vancouver Gastown Hotel","1 Water St","Vancouver","Canada","604-555-4236",5
+637,"Mexico City Frida Kahlo","1 Londres St","Mexico City","Mexico","55-5555-4237",5
+638,"Oaxaca Zocalo Inn","1 Hidalgo St","Oaxaca","Mexico","951-555-4238",4
+639,"San Juan Rainforest Suites","1 El Yunque Rd","San Juan","Puerto Rico","787-555-4239",5
+640,"Kingston Trench Town Hotel","1 First St","Kingston","Jamaica","876-555-4240",4
+641,"Port-of-Spain Carnival Inn","1 Queen's Park Savannah","Port-of-Spain","Trinidad","868-555-4241",4
+642,"Barbados Crane Resort","1 Crane Beach Rd","Bridgetown","Barbados","246-555-4242",5
+643,"Reykjavik Geothermal Inn","1 Blue Lagoon Rd","Reykjavik","Iceland","5-555-4243",5
+644,"Oslo Nobel Peace Center","1 Brynjulf Bulls Plass","Oslo","Norway","2-555-4244",4
+645,"Stockholm ABBA Museum Inn","1 Djurgårdsvägen","Stockholm","Sweden","8-555-4245",5
+646,"Helsinki Suomenlinna Hotel","1 Suomenlinna B","Helsinki","Finland","9-555-4246",4
+647,"Tallinn Old Town View","1 Raekoja plats","Tallinn","Estonia","6-555-4247",5
+648,"Riga Art Nouveau Suites","1 Alberta St","Riga","Latvia","6-555-4248",4
+649,"Vilnius Gediminas Tower","1 Pilies St","Vilnius","Lithuania","5-555-4249",4
+650,"Minsk Victory Square Hotel","1 Pobediteley Ave","Minsk","Belarus","17-555-4250",4
+651,"Kyiv Pechersk Lavra Inn","1 Lavrska St","Kyiv","Ukraine","44-555-4251",4
+652,"Chisinau Wine Cellar Inn","1 Stefan cel Mare Ave","Chisinau","Moldova","22-555-4252",4
+653,"Bucharest Old Court Suites","1 Franceza St","Bucharest","Romania","21-555-4253",4
+654,"Sofia St. George Rotunda","1 Serdika Metro Station","Sofia","Bulgaria","2-555-4254",5
+655,"Tirana Pyramid Hotel","1 Dëshmorët e Kombit Blvd","Tirana","Albania","4-555-4255",4
+656,"Skopje Stone Bridge Hotel","1 Ploshtad Makedonija","Skopje","Macedonia","2-555-4256",4
+657,"Thessaloniki White Tower","1 Nikis Ave","Thessaloniki","Greece","2310-55-4257",5
+658,"Paphos Tomb of the Kings","1 Tombs of the Kings Ave","Paphos","Cyprus","26-555-4258",4
+659,"Larnaca Salt Lake Hotel","1 Artemis Ave","Larnaca","Cyprus","24-555-4259",4
+660,"Antalya Old Town Inn","1 Kaleiçi St","Antalya","Turkey","242-555-4260",5
+661,"Izmir Aegean Suites","1 Kordon St","Izmir","Turkey","232-555-4261",4
+662,"Tbilisi Old Town Hotel","1 Kote Abkhazi St","Tbilisi","Georgia","32-555-4262",5
+663,"Yerevan Cascade Inn","1 Tamanyan St","Yerevan","Armenia","10-555-4263",4
+664,"Baku Flame Towers Hotel","1 Heydar Aliyev Ave","Baku","Azerbaijan","12-555-4264",5
+665,"Astana Bayterek View","1 Nurzhol Blvd","Astana","Kazakhstan","7172-55-4265",5
+666,"Tashkent Silk Road Suites","1 Amir Temur Square","Tashkent","Uzbekistan","71-555-4266",4
+667,"Samarkand Registan Hotel","1 Registan St","Samarkand","Uzbekistan","66-555-4267",5
+668,"Isfahan Imam Square Inn","1 Naqsh-e Jahan Square","Isfahan","Iran","31-555-4268",4
+669,"Dubai Jumeirah Beach","1 JBR Walk","Dubai","UAE","4-555-4269",5
+670,"Doha Museum of Islamic Art","1 Corniche Promenade","Doha","Qatar","4-555-4270",5
+671,"Kuwait Towers Hotel","1 Arabian Gulf St","Kuwait City","Kuwait","22-5555-4271",4
+672,"Manama Pearl Diving Suites","1 Bahrain Bay","Manama","Bahrain","17-555-4272",5
+673,"Riyadh Historical Palace","1 Ad-Diriyah Rd","Riyadh","Saudi Arabia","11-5555-4273",4
+674,"Muscat Sultan Qaboos Hotel","1 Sultan Qaboos St","Muscat","Oman","24-555-4274",5
+675,"Beirut Pigeon Rocks Hotel","1 Raouché Blvd","Beirut","Lebanon","1-555-4275",4
+676,"Amman Downtown Hotel","1 King Hussein St","Amman","Jordan","6-555-4276",4
+677,"Jerusalem Old City Inn","1 Jaffa Gate","Jerusalem","Israel","2-555-4277",5
+678,"Tel Aviv Bauhaus Hotel","1 Dizengoff Square","Tel Aviv","Israel","3-5555-4278",5
+679,"Cairo Al-Azhar Hotel","1 Al-Azhar St","Cairo","Egypt","2-555-4279",4
+680,"Alexandria Citadel Suites","1 Al-Guesh St","Alexandria","Egypt","3-555-4280",4
+681,"Tunis Carthage View","1 Punic Port Rd","Tunis","Tunisia","71-555-4281",4
+682,"Casablanca Hassan II Hotel","1 Boulevard Sour Jdid","Casablanca","Morocco","522-55-4282",5
+683,"Marrakech Koutoubia Inn","1 Jemaa el-Fnaa","Marrakech","Morocco","524-55-4283",5
+684,"Dakar Goree Island Hotel","1 Place de l'Indépendance","Dakar","Senegal","33-555-4284",4
+685,"Accra National Museum","1 Barnes Rd","Accra","Ghana","21-555-4285",4
+686,"Lagos Lekki Beach Resort","1 Ajah-Epe Expy","Lagos","Nigeria","1-555-4286",4
+687,"Nairobi National Park Inn","1 Langata Rd","Nairobi","Kenya","20-555-4287",5
+688,"Cape Town Bo-Kaap Inn","1 Wale St","Cape Town","South Africa","21-5555-4288",4
+689,"Johannesburg Apartheid Museum","1 Northern Pkwy","Johannesburg","South Africa","11-555-4289",4
+690,"Port Louis Sugar Estate","1 Labourdonnais Rd","Port Louis","Mauritius","212-555-4290",5
+691,"Antananarivo Rova View","1 Rova Rd","Antananarivo","Madagascar","20-55-4291",4
+692,"Brasília Cathedral Suites","1 Eixo Monumental","Brasília","Brazil","61-555-4292",4
+693,"Salvador Pelourinho Inn","1 Ladeira do Carmo","Salvador","Brazil","71-555-4293",5
+694,"Recife Beach Hotel","1 Boa Viagem Ave","Recife","Brazil","81-555-4294",4
+695,"Manaus Amazon Lodge","1 Rio Negro Rd","Manaus","Brazil","92-555-4295",5
+696,"Lima Huaca Pucllana Suites","1 Nicolás de Rivera","Lima","Peru","1-555-4296",4
+697,"Quito Middle of the World","1 Guayasamin Ave","Quito","Ecuador","2-555-4297",4
+698,"Caracas Central Park Hotel","1 Avenida Lecuna","Caracas","Venezuela","212-555-4298",4
+699,"Buenos Aires Recoleta Suites","1 Alvear Ave","Buenos Aires","Argentina","11-5555-4299",5
+700,"Ushuaia End of the World","1 San Martín Ave","Ushuaia","Argentina","2901-55-4300",5
+701,"The Crystal Tower","100 Sky High Ave","New York","USA","212-555-4301",5
+702,"Palm Coast Inn","20 Beachside Rd","Miami","USA","305-555-4302",4
+703,"Aspen Ski Resort","5 Powder Ln","Denver","USA","303-555-4303",5
+704,"Windsor Castle View","1 Thames St","London","UK","20-7555-4304",5
+705,"Ginza Luxury Stay","7-3-1 Chuo-dori","Tokyo","Japan","3-5555-4305",4
+706,"Jumeirah Beach Suites","1 Al Sufouh Rd","Dubai","UAE","4-555-4306",5
+707,"Trastevere Charming Inn","15 Vicolo del Cinque","Rome","Italy","06-5555-4307",4
+708,"Eixample Modern Hotel","50 Carrer de Mallorca","Barcelona","Spain","93-5555-4308",5
+709,"Incheon Port Hotel","15 Seaport Dr","Seoul","South Korea","2-5555-4309",4
+710,"Whistler Blackcomb Lodge","1 Village Stroll","Whistler","Canada","604-555-4310",5
+711,"Santa Monica Pier Hotel","1 Ocean Ave","Los Angeles","USA","323-555-4311",4
+712,"Magnificent Mile Suites","20 Michigan Ave","Chicago","USA","312-555-4312",5
+713,"Latin Quarter Inn","5 Rue Saint-Jacques","Paris","France","1-5555-4313",4
+714,"Bondi Icebergs Hotel","1 Notts Ave","Sydney","Australia","02-5555-4314",5
+715,"Kochi Backwater Retreat","10 Marine Dr","Kochi","India","484-555-4315",4
+716,"Dresden Frauenkirche Hotel","1 Neumarkt","Dresden","Germany","351-555-4316",5
+717,"Salzburg Mozart Suites","1 Getreidegasse","Salzburg","Austria","662-555-4317",5
+718,"Kruger Park Lodge","5 Safari Dr","Mbombela","South Africa","13-555-4318",5
+719,"Suzhou Garden Hotel","1 Canglang St","Suzhou","China","512-555-4319",4
+720,"Recife Beach Suites","10 Boa Viagem Ave","Recife","Brazil","81-555-4320",4
+721,"Yellowstone Geyser Inn","1 Old Faithful Rd","Jackson","USA","307-555-4321",4
+722,"Cork Harbour Hotel","5 Parnell Pl","Cork","Ireland","21-555-4322",4
+723,"Cesky Krumlov Inn","1 Castle St","Cesky Krumlov","Czechia","380-555-4323",5
+724,"Santorini Caldera Suites","1 Oia Cliff","Santorini","Greece","22860-55-4324",5
+725,"Rotterdam Cube House Hotel","1 Overblaak St","Rotterdam","Netherlands","10-555-4325",4
+726,"Luxor Temple View","1 Nile Corniche","Luxor","Egypt","95-555-4326",4
+727,"Córdoba Mezquita Hotel","1 Calle Cardenal Herrero","Córdoba","Spain","957-555-4327",5
+728,"Penang Heritage Hotel","1 Lebuh Victoria","George Town","Malaysia","4-555-4328",4
+729,"Tampere Lake Hotel","5 Pyynikintie","Tampere","Finland","3-555-4329",4
+730,"Lucerne Chapel Bridge Inn","1 Kapellbrücke","Lucerne","Switzerland","41-555-4330",5
+731,"Albuquerque Balloon Fiesta","1 Balloon Fiesta Pkwy","Albuquerque","USA","505-555-4331",4
+732,"Providence Waterplace Hotel","1 Providence Pl","Providence","USA","401-555-4332",4
+733,"San Miguel de Allende Inn","1 Canal St","San Miguel de Allende","Mexico","415-555-4333",5
+734,"Bergen Wharf Suites","1 Bryggen Quay","Bergen","Norway","55-555-4334",5
+735,"Porto Wine Cellar Stay","5 Rua de Santa Catarina","Porto","Portugal","22-555-4335",4
+736,"Bratislava Castle Hotel","1 Zamocka St","Bratislava","Slovakia","2-555-4336",4
+737,"Chiang Mai Night Bazaar","1 Chang Klan Rd","Chiang Mai","Thailand","53-555-4337",4
+738,"Goreme Cave Hotel","1 Göreme Valley","Goreme","Turkey","384-555-4338",5
+739,"Naples Beach Hotel","20 5th Ave S","Naples","USA","239-555-4339",5
+740,"Gothenburg Liseberg Inn","1 Södra Vägen","Gothenburg","Sweden","31-555-4340",4
+741,"Austin Music Hotel","1 Red River St","Austin","USA","512-555-4341",4
+742,"Carmel-by-the-Sea Cottages","1 Scenic Rd","Carmel-by-the-Sea","USA","831-555-4342",5
+743,"Nara Deer Park Inn","1 Nara Park","Nara","Japan","742-55-4343",4
+744,"Glasgow Merchant City Hotel","1 George Square","Glasgow","UK","141-555-4344",4
+745,"Verona Arena Suites","1 Piazza Bra","Verona","Italy","045-555-4345",5
+746,"Durban Golden Mile Hotel","1 Marine Parade","Durban","South Africa","31-555-4346",4
+747,"Dubai Spice Souk Inn","1 Al Ras St","Dubai","UAE","4-555-4347",5
+748,"Victoria Inner Harbour Hotel","1 Belleville St","Victoria","Canada","250-555-4348",5
+749,"Scottsdale Old Town","1 E Main St","Scottsdale","USA","480-555-4349",4
+750,"Mobile Mardi Gras Hotel","1 Government St","Mobile","USA","251-555-4350",4
+751,"Busan Beach Resort","1 Haeundae Beach","Busan","South Korea","51-555-4351",5
+752,"Lausanne Olympic Museum","1 Quai d'Ouchy","Lausanne","Switzerland","21-555-4352",5
+753,"Sentosa Island Resort","1 Sentosa Gateway","Singapore","Singapore","65-5555-4353",5
+754,"Cebu Magellan Hotel","1 Lapu-Lapu St","Cebu City","Philippines","32-555-4354",4
+755,"Hoi An Ancient Town Inn","1 Tran Phu St","Hoi An","Vietnam","235-555-4355",5
+756,"Valencia City of Arts","1 Avinguda del Saler","Valencia","Spain","96-555-4356",4
+757,"Tulum Jungle Suites","1 Carretera Tulum","Tulum","Mexico","984-555-4357",5
+758,"Cartagena Walled City","1 Calle de la Mantilla","Cartagena","Colombia","5-555-4358",5
+759,"Medellin Botero Suites","1 Plaza Botero","Medellin","Colombia","4-555-4359",4
+760,"Quito Old Town Hotel","1 Plaza de la Independencia","Quito","Ecuador","2-555-4360",5
+761,"Savannah River Street Inn","1 River St","Savannah","USA","912-555-4361",4
+762,"Charleston Historic Inn","1 Broad St","Charleston","USA","843-555-4362",5
+763,"San Juan Condado Beach","1 Ashford Ave","San Juan","Puerto Rico","787-555-4363",5
+764,"Punta Cana Resort","1 Bávaro Beach","Punta Cana","Dom. Rep.","809-555-4364",5
+765,"Montego Bay Hip Strip","1 Gloucester Ave","Montego Bay","Jamaica","876-555-4365",4
+766,"Port-au-Prince Art Hotel","1 Delmas Rd","Port-au-Prince","Haiti","509-555-4366",4
+767,"Kingston Cultural Suites","1 Hope Rd","Kingston","Jamaica","876-555-4367",4
+768,"Nassau Atlantis View","1 Paradise Island Dr","Nassau","Bahamas","242-555-4368",5
+769,"Grand Cayman Beach Resort","1 Seven Mile Beach","George Town","Cayman Isl.","345-555-4369",5
+770,"Aruba Palm Beach Inn","1 J.E. Irausquin Blvd","Oranjestad","Aruba","297-555-4370",5
+771,"Curaçao Punda Suites","1 Handelskade","Willemstad","Curaçao","599-555-4371",5
+772,"St. Martin Orient Bay","1 Rue du Galisbay","Marigot","Fr. St. Martin","590-555-4372",5
+773,"Barbados Bridgetown Inn","1 Bay St","Bridgetown","Barbados","246-555-4373",4
+774,"Trinidad Carnival Hotel","1 Tragarete Rd","Port-of-Spain","Trinidad","868-555-4374",4
+775,"Guyana Kaieteur Lodge","1 Water St","Georgetown","Guyana","592-555-4375",4
+776,"Suriname Paramaribo Hotel","1 Waterkant","Paramaribo","Suriname","597-555-4376",4
+777,"French Guiana Space Center","1 Avenue Général de Gaulle","Cayenne","Fr. Guiana","594-555-4377",4
+778,"Belize City Museum Inn","1 Regent St","Belize City","Belize","501-555-4378",4
+779,"San Salvador Volcano Stay","1 Calle 5 de Noviembre","San Salvador","El Salvador","503-555-4379",4
+780,"Tegucigalpa Basilica Hotel","1 Blvd Morazan","Tegucigalpa","Honduras","504-555-4380",4
+781,"Managua Metropolitan Suites","1 Pista Juan Pablo II","Managua","Nicaragua","505-555-4381",4
+782,"San Jose National Theatre","1 Avenida 2","San Jose","Costa Rica","506-555-4382",5
+783,"Panama City Causeway Inn","1 Amador Causeway","Panama City","Panama","507-555-4383",5
+784,"Bogota La Candelaria Inn","1 Calle 10","Bogota","Colombia","1-555-4384",4
+785,"Cali Salsa Suites","1 Calle 5","Cali","Colombia","2-555-4385",4
+786,"Arequipa Colca Canyon Inn","1 Plaza de Armas","Arequipa","Peru","54-555-4386",5
+787,"La Paz Witches Market","1 Calle Linares","La Paz","Bolivia","2-555-4387",4
+788,"Santiago Plaza de Armas","1 Paseo Ahumada","Santiago","Chile","2-555-4388",4
+789,"Mendoza Wine Hotel","1 Av. Sarmiento","Mendoza","Argentina","261-555-4389",5
+790,"Rosario Paraná River Suites","1 Avenida Belgrano","Rosario","Argentina","341-555-4390",4
+791,"Montevideo Pocitos Beach","1 Rambla República del Perú","Montevideo","Uruguay","2-555-4391",4
+792,"Foz do Iguaçu Falls Inn","1 Avenida das Cataratas","Foz do Iguaçu","Brazil","45-555-4392",5
+793,"Brasília Lake Paranoá","1 SHTN Trecho 1","Brasília","Brazil","61-555-4393",5
+794,"Porto Alegre Gremio Hotel","1 Av. Padre Cacique","Porto Alegre","Brazil","51-555-4394",4
+795,"Manaus Opera House Hotel","1 Avenida Eduardo Ribeiro","Manaus","Brazil","92-555-4395",5
+796,"Salvador Farol da Barra","1 Av. Sete de Setembro","Salvador","Brazil","71-555-4396",4
+797,"Recife Old Town Suites","1 Rua do Bom Jesus","Recife","Brazil","81-555-4397",4
+798,"Natal Ponta Negra Hotel","1 Av. Engenheiro Roberto Freire","Natal","Brazil","84-555-4398",5
+799,"Fortaleza Beach Park","1 Av. Santos Dumont","Fortaleza","Brazil","85-555-4399",5
+800,"Belem Amazon River Inn","1 Av. Presidente Vargas","Belem","Brazil","91-555-4400",4
+801,"Amsterdam Jordaan Suites","1 Elandsgracht","Amsterdam","Netherlands","20-5555-4401",5
+802,"Utrecht Dom Tower Hotel","1 Domplein","Utrecht","Netherlands","30-555-4402",4
+803,"Antwerp Central Station","1 Pelikaanstraat","Antwerp","Belgium","3-555-4403",4
+804,"Ghent Gravensteen Inn","1 Sint-Veerleplein","Ghent","Belgium","9-555-4404",4
+805,"Luxembourg Bock Casemates","1 Rue Sigefroi","Luxembourg City","Luxembourg","4-555-4405",5
+806,"Strasbourg Petite France","1 Quai du Woerthel","Strasbourg","France","3-555-4406",5
+807,"Lyon Old Town Hotel","1 Place Saint-Jean","Lyon","France","4-555-4407",4
+808,"Marseille Vieux Port Suites","1 Quai du Port","Marseille","France","4-555-4408",4
+809,"Bordeaux Wine Hotel","1 Place de la Bourse","Bordeaux","France","5-555-4409",5
+810,"Toulouse Capitol Suites","1 Place du Capitole","Toulouse","France","5-555-4410",4
+811,"Zurich Old Town Hotel","1 Limmatquai","Zurich","Switzerland","44-555-4411",5
+812,"Bern Bear Park Inn","1 Grosser Muristalden","Bern","Switzerland","31-555-4412",5
+813,"Interlaken Lake View","1 Hauptstrasse","Interlaken","Switzerland","33-555-4413",5
+814,"Munich Hofbräuhaus Inn","1 Platzl","Munich","Germany","89-555-4414",4
+815,"Cologne Cathedral Hotel","1 Domkloster","Cologne","Germany","221-555-4415",4
+816,"Frankfurt Financial Suites","1 Main Tower","Frankfurt","Germany","69-5555-4416",5
+817,"Hamburg Reeperbahn Inn","1 Reeperbahn","Hamburg","Germany","40-555-4417",4
+818,"Dusseldorf Altstadt Hotel","1 Ratinger Str","Dusseldorf","Germany","211-555-4418",4
+819,"Copenhagen Tivoli Inn","1 Vesterbrogade","Copenhagen","Denmark","33-555-4419",5
+820,"Aarhus Latin Quarter Hotel","1 Skolegade","Aarhus","Denmark","89-555-4420",4
+821,"Malmo Turning Torso View","1 Lilla Torg","Malmo","Sweden","40-555-4421",4
+822,"Oslo Akershus Fortress","1 Akershusstranda","Oslo","Norway","2-555-4422",5
+823,"Trondheim Nidaros Inn","1 Nidarosdomen","Trondheim","Norway","73-555-4423",4
+824,"Reykjavik Harpa Hotel","1 Austurbakki","Reykjavik","Iceland","5-555-4424",5
+825,"Helsinki Senate Square","1 Senaatintori","Helsinki","Finland","9-555-4425",4
+826,"Turku Castle Hotel","1 Linnankatu","Turku","Finland","2-555-4426",4
+827,"Tallinn Toompea Castle","1 Lossi plats","Tallinn","Estonia","6-555-4427",5
+828,"Riga Old Town Hotel","1 Kalku iela","Riga","Latvia","6-555-4428",4
+829,"Vilnius Cathedral Suites","1 Katedros aikštė","Vilnius","Lithuania","5-555-4429",4
+830,"Warsaw Palace of Culture","1 Plac Defilad","Warsaw","Poland","22-5555-4430",5
+831,"Krakow Main Square Inn","1 Rynek Główny","Krakow","Poland","12-555-4431",5
+832,"Poznan Old Market Hotel","1 Stary Rynek","Poznan","Poland","61-555-4432",4
+833,"Prague Dancing House","1 Jiráskovo náměstí","Prague","Czechia","2-555-4433",5
